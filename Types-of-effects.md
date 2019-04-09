@@ -3,6 +3,8 @@
 * Swap
 * Flip
 * Seal
+* Place
+* Scry and place
 
 ### Construct effects
 * Return
