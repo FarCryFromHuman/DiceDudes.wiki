@@ -1,7 +1,7 @@
 ### GUIDE
 * [A B C] - the three glyphs
-* [] - Cantrip slot
-* () - Ritual slot
+* [ ] - Cantrip slot
+* ( ) - Ritual slot
 * X - Sorcery
 * O - Aura
 * [^] - Cantrip slot with auto-return
@@ -41,16 +41,16 @@
   * O At the start of your turn, place a construct in your army. (battle)
 * [B C] <-> [A]
   * O At the start of your turn, if you have no foci placed, place one (pieces)
-  * [] Return one focus and place two foci (pieces)
+  * [ ] Return one focus and place two foci (pieces)
 * [A C] <-> [B]
   * X You must meditate on your next turn. During that turn you cannot be attacked. (actions)
-  * () Invoke once before you meditate. (actions)
+  * ( ) Invoke once before you meditate. (actions)
 * [A] <-> [B]
-  * [] Return three other constructs on the field. (pieces)
-  * [] Draw three tiles; place one and place a focus on it, then put the other tiles on top of the stack. (tiles)
+  * [ ] Return three other constructs on the field. (pieces)
+  * [ ] Draw three tiles; place one and place a focus on it, then put the other tiles on top of the stack. (tiles)
 * [B] <-> [C]
-  * [] Move a tile. (tiles)
-  * ()() After you claim a tile, you may flip it. (tiles)
+  * [ ] Move a tile. (tiles)
+  * ( )( ) After you claim a tile, you may flip it. (tiles)
 * [A] <-> [C]
-  * [] Swap a tile. (tiles)
-  * ()() +1 Sword when attacking. (battle)
+  * [ ] Swap a tile. (tiles)
+  * ( )( ) +1 Sword when attacking. (battle)
