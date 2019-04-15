@@ -78,3 +78,51 @@
 * [A] <-> [C]
   * [_][_] Flip an unfocused tile. (tiles)
   * [_][_] Move an unfocused tile. (tiles)
+
+### SET 3: ADJACENCY
+* Theme: co-located tiles
+* Ranking: pieces(4) > tiles(4) > actions(2) > battle(2)
+* Spells: 6 cantrips, 3 rituals, 2 auras, 1 sorcery
+* Wild: Gain a construct for each adjacent tile you have focused.
+* [A B] <-> [C]
+  * O At the start of your turn, return your focus and swap two adjacent tiles. (tiles)
+  * [^] Place 6 constructs in your army; choose an opponent to place 3 constructs in their army. (battle)
+* [B C] <-> [A]
+  * O After you meditate, fully invoke a ritual. (pieces)
+  * [_][_] Rotate three adjacent tiles. (pieces)
+* [A C] <-> [B]
+  * X Before you claim this, place two adjacent tiles onto the stack. (tiles)
+  * ( )( ) Before you attack, choose a tile adjacent to the contested tile; its foci do not count for the battle. (battle)
+* [A] <-> [B]
+  * [^][^] Move a tile adjacent to another tile to any other position adjacent to that tile. (tiles)
+  * [_] Move a focus to an adjacent tile. (pieces)
+* [B] <-> [C]
+  * [_] Choose a tile and return your focus on it; move two tiles adjacent to it. (tiles)
+  * ( ) At the start of your turn, place a focus on a tile adjacent to your tile. (pieces)
+* [A] <-> [C]
+  * [_][_] Flip two adjacent tiles. (tiles)
+  * ( )( ) After the defender returns any foci in battle with you, place a construct in your army for each of the defender's tiles adjacent to the contested tile. (battle)
+
+### SET 4: RUNES
+* Theme: matching runes
+* Ranking: pieces(4) > tiles(4) > actions(2) > battle(2)
+* Spells: 6 cantrips, 3 rituals, 2 auras, 1 sorcery
+* Wild: Gain a construct for each of your tiles with the rune used to claim this.
+* [A B] <-> [C]
+  * [^] Swap two of your tiles with matching runes. (tiles)
+  * ( ) Opponents must return a focus to place a tile next to your tiles. (tiles)
+* [B C] <-> [A]
+  * O You may return foci here. (*)(*) (pieces)
+  * ( ) After you meditate, place a focus on two tiles with matching runes. (pieces)
+* [A C] <-> [B]
+  * X After you claim this, place a tile in this tile's former space. (tiles)
+  * [^] Battle, adding +1 to your focus for each tile with a rune matching the contested tile. (battle)
+* [A] <-> [B]
+  * [^] Move your tile adjacent to another tile with a matching rune. (tiles)
+  * [_] Choose two tiles with matching runes; swap all foci on them. (pieces)
+* [B] <-> [C]
+  * [_] Return a focus; return all constructs on your tiles with a rune matching the tile your focus was on (except this one). (pieces)
+  * ( )( ) When you attack, add a clash for each tile adjacent to the contested tile with a matching rune. (battle)
+* [A] <-> [C]
+  * [_] Flip three tiles with matching runes. (tiles)
+  * ( ) Before you claim a tile, seal a tile with a matching rune. (tiles)
