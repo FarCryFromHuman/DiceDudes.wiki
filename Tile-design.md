@@ -57,7 +57,7 @@
 
 ### SET 2: UNFOCUSED
 * Theme: unfocused tiles
-* Ranking: tiles(4) > pieces(4) > battle(2) > actions(2)
+* Ranking: tiles(5) > pieces(4) > battle(3) > actions(0)
 * Spells: 8 cantrips, 1 ritual, 1 aura, 2 sorceries
 * Wild: Gain 1 construct for each unfocused tile
 * [A B] <-> [C]
@@ -74,7 +74,7 @@
   * [_][_] Place two tiles. (tiles)
 * [B] <-> [C]
   * [_] Battle on two different tiles. (battle)
-  * ( )( ) After you return the last focus on a tile, place 3 constructs in your army. (tiles)
+  * ( )( ) After you return the last focus on a tile, place 3 constructs in your army. (battle)
 * [A] <-> [C]
   * [_][_] Flip an unfocused tile. (tiles)
-  * [_][_] Move an unfocused tile. (battle)
+  * [_][_] Move an unfocused tile. (tiles)
