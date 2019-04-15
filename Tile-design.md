@@ -54,3 +54,27 @@
 * [A] <-> [C]
   * [_] Swap a tile. (tiles)
   * ( )( ) +1 Sword when attacking. (battle)
+
+### SET 2: UNFOCUSED
+* Theme: unfocused tiles
+* Ranking: tiles(4) > pieces(4) > battle(2) > actions(2)
+* Spells: 8 cantrips, 1 ritual, 1 aura, 2 sorceries
+* Wild: Gain 1 construct for each unfocused tile
+* [A B] <-> [C]
+  * X Return all pieces on a tile. (pieces)
+  * O Before you are attacked, return all constructs on the contested tile. (pieces)
+* [B C] <-> [A]
+  * [^] Move a focus to an unfocused tile. (pieces)
+  * [^] Flip or move an unfocused tile. (tiles)
+* [A C] <-> [B]
+  * X Return three foci from tiles with only one focus. (pieces)
+  * [^] Swap an unfocused tile and another tile. (tiles)
+* [A] <-> [B]
+  * [_] Battle twice on a tile. (battle)
+  * [_][_] Place two tiles. (tiles)
+* [B] <-> [C]
+  * [_] Battle on two different tiles. (battle)
+  * ( )( ) After you return the last focus on a tile, place 3 constructs in your army. (tiles)
+* [A] <-> [C]
+  * [_][_] Flip an unfocused tile. (tiles)
+  * [_][_] Move an unfocused tile. (battle)
