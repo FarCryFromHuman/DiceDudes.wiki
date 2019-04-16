@@ -65,7 +65,7 @@ Spells are the core mechanic with which a player interacts with the field and th
 > AURAS - The effects of an aura always benefit all players that own it.
 
 Both cantrips and rituals have at least one **invocation slot**, denoted as empty squares. Players place their power cubes on invocation slots to invoke the spell the slots belong to.
-> INVOKE - When ordered to invoke, the active player chooses an empty invocation slot on a cantrip or ritual he owns. The active player then places one cube from their pool on that invocation slot, and follows the correct instructions below: 
+> INVOKE - When ordered to invoke, the active player chooses an empty invocation slot on a cantrip or ritual they own. The active player then places one cube from their pool on that invocation slot, and follows the correct instructions below: 
 
 > INVOKING A CANTRIP - The active player immediately resolves the effect of the cantrip, then play continues as normal.
 
@@ -94,7 +94,7 @@ The **pool** and **fortress** are described below, as they appear on aspirant bo
 
 >FORTRESS - The fortress contains power cubes the player has committed for wizardly combat. They may not be used to invoke, and are commonly returned to a player's pool as they are destroyed in battle or during **meditation**.
 
->MEDITATE - Most wizards have an effect labeled **meditate**. The exact details of the effect may vary from wizard to wizard, but any effects owned by the active player that occur before or after **meditation** trigger from the resolution of the active player's **meditate** effect. If the active player has no meditate effect, he cannot trigger abilities associated with it.
+>MEDITATE - Most wizards have an effect labeled **meditate**. The exact details of the effect may vary from wizard to wizard, but any effects owned by the active player that occur before or after **meditation** trigger from the resolution of the active player's **meditate** effect. If the active player has no meditate effect, they cannot trigger abilities associated with it.
 
 #### The Field and Tiles
 The field is comprised of a dynamic assortment of tiles arranged around 2-4 **core** tiles. Tiles are **placed** from the stack adjacent to other tiles on the field, and are removed from the field and added to player areas when **claimed**. Typically, a player may only claim a tile when it is in a specific pattern, and they own all tiles in the pattern.
