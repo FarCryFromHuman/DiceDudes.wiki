@@ -40,7 +40,7 @@
   * [^] Return any constructs from your army. (pieces)
   * O At the start of your turn, place a construct in your army. (battle)
 * [B C] <-> [A]
-  * O At the start of your turn, if you have no foci placed, place one (pieces)
+  * O At the start of your turn, move your focus. (pieces)
   * [_] Return one focus and place two foci (pieces)
 * [A C] <-> [B]
   * X You must meditate on your next turn. During that turn you cannot be attacked. (actions)
@@ -55,20 +55,20 @@
   * [_] Swap a tile. (tiles)
   * ( )( ) +1 Sword when attacking. (battle)
 
-### SET 2: UNFOCUSED
-* Theme: unfocused tiles
+### SET 2: INVOKED
+* Theme: invoked tiles
 * Ranking: tiles(5) > pieces(4) > battle(3) > actions(0)
 * Spells: 8 cantrips, 1 ritual, 1 aura, 2 sorceries
-* Wild: Gain 1 construct for each unfocused tile
+* Wild: Gain 1 construct for each invoked tile
 * [A B] <-> [C]
   * X Return all pieces on a tile. (pieces)
   * O Before you are attacked, return all constructs on the contested tile. (pieces)
 * [B C] <-> [A]
-  * [^] Move a focus to an unfocused tile. (pieces)
-  * [^] Flip or move an unfocused tile. (tiles)
+  * [^] Move a focus to an invoked tile. (pieces)
+  * [^] Flip or move an invoked tile. (tiles)
 * [A C] <-> [B]
   * X Return three foci from tiles with only one focus. (pieces)
-  * [^] Swap an unfocused tile and another tile. (tiles)
+  * [^] Swap an invoked tile and another tile. (tiles)
 * [A] <-> [B]
   * [_] Battle twice on a tile. (battle)
   * [_][_] Place two tiles. (tiles)
@@ -76,8 +76,8 @@
   * [_] Battle on two different tiles. (battle)
   * ( )( ) After you return the last focus on a tile, place 3 constructs in your army. (battle)
 * [A] <-> [C]
-  * [_][_] Flip an unfocused tile. (tiles)
-  * [_][_] Move an unfocused tile. (tiles)
+  * [_][_] Flip an invoked tile. (tiles)
+  * [_][_] Move an invoked tile. (tiles)
 
 ### SET 3: ADJACENCY
 * Theme: co-located tiles
@@ -112,7 +112,7 @@
   * [^] Swap two of your tiles with matching runes. (tiles)
   * ( ) Opponents must return a focus to place a tile next to your tiles. (tiles)
 * [B C] <-> [A]
-  * O You may return foci here. (*)(*) (pieces)
+  * O At the start of your turn, return 2 foci to gain 1 power. (pieces)
   * ( ) After you meditate, place a focus on two tiles with matching runes. (pieces)
 * [A C] <-> [B]
   * X After you claim this, place a tile in this tile's former space. (tiles)
